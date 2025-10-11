@@ -1,0 +1,149 @@
+# -----------------------------------------------------------------------------
+# Site settings
+# -----------------------------------------------------------------------------
+
+title: Elsa Sunde
+first_name: Elsa
+last_name: Sunde
+email: # to be added
+description: >
+  High school junior passionate about STEM education, community service, and leadership.
+  Portfolio showcasing academic achievements, volunteering, and extracurricular activities.
+footer_text: >
+  © 2024 Elsa Sunde. All rights reserved.
+keywords: high-school-portfolio, college-applications, student-portfolio, Elsa-Sunde
+lang: en
+icon: 🎓
+
+url: https://cchacin.github.io # Update when custom domain is configured
+baseurl: /elsasunde.com # Base path for project pages
+last_updated: false
+
+# -----------------------------------------------------------------------------
+# Theme
+# -----------------------------------------------------------------------------
+
+# Enable dark mode
+enable_darkmode: true
+darkmode_permanent: false # Allow users to toggle
+
+# -----------------------------------------------------------------------------
+# SEO & Social Media
+# -----------------------------------------------------------------------------
+
+# Open Graph / Social Media
+twitter_username: # optional
+og_image: /assets/images/og-image.svg # Social sharing image (1200x630px recommended)
+
+# SEO
+author: Elsa Sunde
+twitter:
+  card: summary_large_image
+social:
+  name: Elsa Sunde
+  links:
+    # - https://linkedin.com/in/your-profile
+    # - https://github.com/your-username
+
+# -----------------------------------------------------------------------------
+# Collections
+# -----------------------------------------------------------------------------
+
+collections:
+  volunteering:
+    output: true
+    permalink: /volunteering/:name/
+  events:
+    output: true
+    permalink: /events/:name/
+  activities:
+    output: true
+    permalink: /activities/:name/
+
+# Default values for collections
+defaults:
+  - scope:
+      path: ""
+      type: "volunteering"
+    values:
+      layout: "collection-item"
+  - scope:
+      path: ""
+      type: "events"
+    values:
+      layout: "collection-item"
+  - scope:
+      path: ""
+      type: "activities"
+    values:
+      layout: "collection-item"
+  - scope:
+      path: ""
+      type: "pages"
+    values:
+      layout: "page"
+
+# -----------------------------------------------------------------------------
+# Jekyll settings
+# -----------------------------------------------------------------------------
+
+# Build settings
+markdown: kramdown
+highlighter: rouge
+permalink: pretty
+
+# Kramdown options
+kramdown:
+  input: GFM
+  syntax_highlighter_opts:
+    css_class: 'highlight'
+    span:
+      line_numbers: false
+    block:
+      line_numbers: false
+      start_line: 1
+
+# Sass/SCSS options
+sass:
+  sass_dir: _sass
+  style: compressed
+
+# Includes / Excludes
+include: ['_pages']
+exclude:
+  - bin/
+  - Gemfile
+  - Gemfile.lock
+  - node_modules/
+  - vendor/
+  - LICENSE
+  - .sass-cache/
+  - .jekyll-cache/
+  - gemfiles/
+  - samples/
+  - docs/
+  - CLAUDE.md
+  - README.md
+
+keep_files:
+  - CNAME
+  - .nojekyll
+
+# Plugins
+plugins:
+  - jekyll-email-protect
+  - jekyll-sitemap
+  - jekyll-seo-tag
+  - jekyll-feed
+  - jemoji
+
+# -----------------------------------------------------------------------------
+# Optional Features - All Disabled
+# -----------------------------------------------------------------------------
+
+enable_google_analytics: false
+enable_google_verification: false
+
+# Social media - TO BE ADDED
+linkedin_username: # to be added
+github_username: # optional
